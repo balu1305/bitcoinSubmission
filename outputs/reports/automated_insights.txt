@@ -1,0 +1,6 @@
+AUTOMATED INSIGHTS
+==================================================
+1. Best average PnL observed during Extreme Greed
+2. Worst average PnL observed during Extreme Fear
+3. Highest win rate observed during Extreme Greed
+4. Lowest win rate observed during Extreme Fear

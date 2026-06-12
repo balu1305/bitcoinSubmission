@@ -1,0 +1,64 @@
+
+BITCOIN MARKET SENTIMENT
+AND TRADER PERFORMANCE ANALYSIS
+
+Generated:
+2026-06-12 19:12:40.313680
+
+========================================================
+
+DATA OVERVIEW
+
+Total Trades:
+35,864
+
+Unique Traders:
+32
+
+Aggregate PnL:
+$3,624,808.47
+
+========================================================
+
+KEY FINDINGS
+
+1. Best Performing Sentiment:
+Extreme Greed
+
+Average PnL:
+$205.82
+
+--------------------------------------------------------
+
+2. Worst Performing Sentiment:
+Extreme Fear
+
+Average PnL:
+$1.89
+
+--------------------------------------------------------
+
+3. Highest Win Rate:
+Extreme Greed
+
+Win Rate:
+55.33%
+
+========================================================
+
+STRATEGIC INSIGHTS
+
+• Market sentiment influences trader behavior.
+
+• Certain sentiment regimes generate
+  significantly different profitability.
+
+• Top traders behave differently from
+  average traders.
+
+• Large-volume traders display unique
+  risk-return characteristics.
+
+========================================================
+
+END OF REPORT
